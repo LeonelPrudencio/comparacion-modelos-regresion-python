@@ -97,7 +97,7 @@ comparacion-modelos-regresion-python/
 ├── notebooks/
 │   └── laboratorio_modelos_regresion.ipynb
 └── docs/
-    └── resumen_laboratorio_regresion.docx
+    └── resumen_laboratorio_regresion.pdf
 ```
 
 ## Instalación y ejecución
